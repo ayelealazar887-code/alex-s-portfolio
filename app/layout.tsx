@@ -5,7 +5,7 @@ import "./globals.css";
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -19,34 +19,23 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Alazar Ayele — Software Engineer",
+  title: "acct — Command-Line Double-Entry Accounting CLI",
   description:
-    "Portfolio of Alazar Ayele, a Software Engineer building scalable digital products across backend, frontend, and mobile development.",
-  keywords: [
-    "Alazar Ayele",
-    "Software Engineer",
-    "Go",
-    "Golang",
-    "Next.js",
-    "React",
-    "React Native",
-    "Expo",
-    "TypeScript",
-    "SaaS Architecture",
-  ],
+    "Double-entry bookkeeping, bank reconciliation, multi-currency balances, and auditable ledger commits directly from your terminal.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${geistMono.variable} dark antialiased`}
+      className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${geistMono.variable} antialiased`}
     >
-      <body className="min-h-screen bg-[#08090D] text-white font-sans selection:bg-[#173B70] selection:text-white">
+      <body className="min-h-screen bg-[#FFFFFF] text-[#0F1117] font-sans selection:bg-[#EDE9FE] selection:text-[#0F1117]">
         {children}
       </body>
     </html>

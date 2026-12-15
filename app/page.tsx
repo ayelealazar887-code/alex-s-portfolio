@@ -1,28 +1,23 @@
-import { AboutSection } from "@/components/AboutSection";
-import { ContactSection } from "@/components/ContactSection";
-import { EngineeringFocusSection } from "@/components/EngineeringFocusSection";
-import { Footer } from "@/components/Footer";
-import { HeroSection } from "@/components/HeroSection";
-import { MotionProvider } from "@/components/MotionProvider";
-import { Navbar } from "@/components/Navbar";
-import { ProjectsSection } from "@/components/ProjectsSection";
-import { TechMarquee } from "@/components/TechMarquee";
+import { AcctBentoGridSection } from "@/components/acct/BentoGridSection";
+import { AcctCaseCardsSection } from "@/components/acct/CaseCardsSection";
+import { AcctDeveloperCtaSection } from "@/components/acct/DeveloperCtaSection";
+import { AcctFooter } from "@/components/acct/Footer";
+import { AcctHeroSection } from "@/components/acct/HeroSection";
+import { AcctMetricsSection } from "@/components/acct/MetricsSection";
+import { AcctNavbar } from "@/components/acct/Navbar";
 
 export default function Home() {
   return (
-    <MotionProvider>
-      <div className="min-h-screen overflow-x-clip bg-[#08090D] text-white">
-        <Navbar />
-        <main>
-          <HeroSection />
-          <TechMarquee />
-          <AboutSection />
-          <ProjectsSection />
-          <EngineeringFocusSection />
-          <ContactSection />
-        </main>
-        <Footer />
-      </div>
-    </MotionProvider>
+    <div className="min-h-screen overflow-x-clip bg-[#FFFFFF] text-[#0F1117]">
+      <AcctNavbar />
+      <main>
+        <AcctHeroSection />
+        <AcctBentoGridSection />
+        <AcctMetricsSection />
+        <AcctCaseCardsSection />
+        <AcctDeveloperCtaSection />
+      </main>
+      <AcctFooter />
+    </div>
   );
 }
