@@ -1,43 +1,45 @@
 import type { Metadata } from "next";
-import { Geist_Mono, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
+import { Anton, Inter, Martian_Mono } from "next/font/google";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+const anton = Anton({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400"],
   display: "swap",
 });
 
-const plusJakartaSans = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
+const inter = Inter({
+  variable: "--font-sans",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const martianMono = Martian_Mono({
+  variable: "--font-mono",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "acct — Command-Line Double-Entry Accounting CLI",
+  title: "Fallow Row — Heirloom Seed House",
   description:
-    "Double-entry bookkeeping, bank reconciliation, multi-currency balances, and auditable ledger commits directly from your terminal.",
+    "Open-pollinated heirloom seeds grown in small plots, tested by hand, and printed to order.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${geistMono.variable} antialiased`}
+      className={`${anton.variable} ${inter.variable} ${martianMono.variable}`}
     >
-      <body className="min-h-screen bg-[#FFFFFF] text-[#0F1117] font-sans selection:bg-[#EDE9FE] selection:text-[#0F1117]">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
